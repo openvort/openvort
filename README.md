@@ -10,9 +10,17 @@
 
 > **[>>> 在线 Demo 演示 <<<](http://demo.openvort.com/login?isDemo=1)** — 无需安装，立即体验
 
-开源 AI 员工平台 — 创建 AI 员工，让他们与真人一起在企业微信、钉钉、飞书里协作，就像多招了几个同事。
+OpenVort 是微涡（weiwo.com）旗下的开源 AI 开发/团队协作工具，企业可以根据自身业务需求，创建专属的 AI 员工，让他们与真人同事一起在企业微信、钉钉、飞书等平台中沟通协作，参与需求分析、代码开发、项目管理等工作，实现从日常沟通到任务交付的全流程人机协作。
 
-> **Open-source AI Employee Platform** — Create AI employees that work alongside your real team in WeCom, DingTalk, and Feishu — taking requirements, writing code, reviewing PRs, running builds, and generating reports, just like hiring a few more colleagues.
+OpenVort 坚持开源、开放、可扩展的理念，支持灵活接入企业知识库、业务系统及各类开发工具，让 AI 深度融入现有研发与办公体系，降低 AI 应用落地门槛，提升研发效率与团队协作能力。
+
+用 OpenVort 创建 AI 员工，让 AI 成为团队的一员，就像为企业多招了几个随时在线、各有所长的同事。
+> OpenVort is an open-source AI development and team collaboration tool under Weiwo ([weiwo.com](https://weiwo.com)). Enterprises can create dedicated AI employees tailored to their business needs. These AI colleagues can collaborate with human teammates on platforms such as WeCom, DingTalk and Feishu, participating in requirement analysis, code development, project management and other tasks to enable end-to-end human-AI collaboration from daily communication to task delivery.
+
+> Upholding the principles of open source, openness and extensibility, OpenVort supports flexible integration with enterprise knowledge bases, business systems and various development tools. It allows AI to be deeply embedded into existing R&D and office workflows, lowering the barrier to AI implementation and boosting R&D efficiency and team collaboration.
+
+> Build AI employees with OpenVort — let AI become part of your team, just like hiring several always-on colleagues with specialized skills..
+
 
 ## 特性
 
