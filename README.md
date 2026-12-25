@@ -19,7 +19,7 @@ OpenVort 坚持开源、开放、可扩展的理念，支持灵活接入企业�
 
 > Upholding the principles of open source, openness and extensibility, OpenVort supports flexible integration with enterprise knowledge bases, business systems and various development tools. It allows AI to be deeply embedded into existing R&D and office workflows, lowering the barrier to AI implementation and boosting R&D efficiency and team collaboration.
 
-> Build AI employees with OpenVort — let AI become part of your team, just like hiring several always-on colleagues with specialized skills..
+> Build AI employees with OpenVort — let AI become part of your team, just like hiring several always-on colleagues with specialized skills.
 
 
 ## 特性
